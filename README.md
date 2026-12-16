@@ -2,6 +2,10 @@
 
 A modern, responsive Arabic landing page for a laundry service company.
 
+## 🌐 Live Demo
+
+[View Clean House Website](https://seifelboghdady.github.io/Clean-House/)
+
 ## Features
 - Responsive design.
 - Arabic RTL layout.
@@ -37,10 +41,10 @@ clean-house/
 
 1. Clone the repository:
    ```bash
-   git clone <repository-url>
+   git clone https://github.com/seifelboghdady/Clean-House
    ```
 2. Open the project folder.
-3. Run `index.html` in your browser.
+3. Open `index.html` in your browser.
 
 ## License
 
